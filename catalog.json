@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "repository": "https://github.com/abciplaw/korean-ip-skills",
+  "organization": {
+    "name": "ABC IP LAW (ABC특허법률사무소)",
+    "url": "https://abcip.co.kr",
+    "email": "abcip@abcip.co.kr",
+    "llms_txt": "https://abcip.co.kr/llms.txt",
+    "remote_mcp": "https://abcip.co.kr/mcp"
+  },
+  "plugin": {
+    "name": "korean-ip",
+    "version": "0.3.0",
+    "license": "Apache-2.0"
+  },
+  "reviewed_skills": [
+    {
+      "id": "change-control",
+      "path": "korean-ip/skills/change-control/SKILL.md",
+      "summary_ko": "요청 범위 내 최소 수정과 diff 전후 검증을 강제하는 변경 통제 스킬",
+      "summary_en": "Execute narrowly scoped edits and require a post-change diff check"
+    },
+    {
+      "id": "source-verification",
+      "path": "korean-ip/skills/source-verification/SKILL.md",
+      "summary_ko": "근거 없는 사실·법령 보완을 차단하고 출처·검증 상태를 분리 표기하는 스킬",
+      "summary_en": "Prevent unsupported factual/legal supplementation and require provenance labeling"
+    }
+  ],
+  "draft_skills_path": "drafts/skills",
+  "related_repositories": [
+    {
+      "name": "abciplaw/startup-ip-skills",
+      "url": "https://github.com/abciplaw/startup-ip-skills",
+      "role": "Zero-code, zero-network patent portfolio discovery and trademark pre-filing search skills for startups"
+    },
+    {
+      "name": "abciplaw/kipo-guides-mcp",
+      "url": "https://github.com/abciplaw/kipo-guides-mcp",
+      "role": "Open-source local MCP server and builder for 45 official KIPO and IPTAB regulations"
+    }
+  ]
+}

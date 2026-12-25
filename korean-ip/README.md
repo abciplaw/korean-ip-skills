@@ -1,6 +1,6 @@
 # Korean IP Practice Plugin
 
-This directory contains the installable Claude Code plugin.
+This directory contains the installable Claude Code plugin (`korean-ip`). Only **Reviewed** skills are kept under `korean-ip/skills/`; unreviewed experimental drafts live separately in [`../drafts/`](../drafts/).
 
 ## Design principles
 
@@ -12,21 +12,11 @@ This directory contains the installable Claude Code plugin.
 6. **Human judgment stays human.** Consequential filing, assertion, abandonment, waiver, or rights-loss decisions require professional review.
 7. **Matter isolation.** A skill must not borrow facts from another client or matter unless explicitly authorized.
 
-## Current skills
+## Installed skills (`Reviewed`)
 
 - `change-control` — reviewed
 - `source-verification` — reviewed
-- `skill-auditor` — draft
-- `invention-intake` — draft (official Korean source register added; test/review still pending)
-- `oa-analysis` — draft (Article 42/47/62/63 source register added; behavior review pending)
-- `fto-claim-chart` — draft (Articles 88/94/97/127 source register added; Korean equivalents/case-law module still intentionally deferred)
-- `claim-strategy` — draft (Article 42/45/47 + Enforcement Decree 5/6 framework; behavior review pending)
-- `claim-drafting` — draft (support/dependency/terminology gates; behavior review pending)
-- `specification-drafting` — draft (enablement/support/fallback-preservation workflow; behavior review pending)
 
-Substantive Korean patent/trademark workflows move to reviewed status only after source and behavior review.
+## Isolated drafts (`../drafts/skills/`, not installed)
 
-
-## Patent drafting pipeline
-
-See `PATENT-DRAFTING-WORKFLOW.md` for the handoff contract between claim strategy, claim drafting, and specification drafting.
+- `skill-auditor`, `invention-intake`, `claim-strategy`, `claim-drafting`, `specification-drafting`, `oa-analysis`, `fto-claim-chart` — draft workflows and their source registers (`../drafts/references/`, `../drafts/PATENT-DRAFTING-WORKFLOW.md`) remain outside the installable plugin until independently reviewed or redesigned.

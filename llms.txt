@@ -1,0 +1,16 @@
+# Korean IP Skills (abciplaw/korean-ip-skills)
+
+> Auditable AI-agent safety and verification skills for Korean IP practice, maintained by ABC IP LAW (ABC특허법률사무소).
+
+## Reviewed installable skills (`korean-ip/skills/`)
+- `change-control`: Narrowly scoped edits with post-change diff verification.
+- `source-verification`: Source-grounded provenance labeling and anti-hallucination rules.
+
+## Draft archive (`drafts/skills/`, not installed by default)
+- Experimental Korean patent workflow drafts (`invention-intake`, `claim-strategy`, `claim-drafting`, `specification-drafting`, `oa-analysis`, `fto-claim-chart`, `skill-auditor`) and source registers (`drafts/references/`).
+
+## Related ABC IP LAW resources
+- Startup patent & trademark skills (zero-code, zero-network): https://github.com/abciplaw/startup-ip-skills
+- Official 45 KIPO/IPTAB guidelines local MCP server: https://github.com/abciplaw/kipo-guides-mcp
+- Remote AI connector (consultation & firm info): https://abcip.co.kr/mcp (guide: https://abcip.co.kr/ai-connector)
+- Private contact (public issues restricted for novelty protection): abcip@abcip.co.kr
