@@ -11,6 +11,6 @@
 
 ## Related ABC IP LAW resources
 - Startup patent & trademark skills (zero-code, zero-network): https://github.com/abciplaw/startup-ip-skills
-- Official 45 KIPO/IPTAB guidelines local MCP server: https://github.com/abciplaw/kipo-guides-mcp
+- Official 45 MOIP (formerly KIPO)/IPTAB guidelines local MCP server: https://github.com/abciplaw/kipo-guides-mcp
 - Remote AI connector (consultation & firm info): https://abcip.co.kr/mcp (guide: https://abcip.co.kr/ai-connector)
 - Private contact (public issues restricted for novelty protection): abcip@abcip.co.kr
